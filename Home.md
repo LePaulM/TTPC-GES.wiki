@@ -45,12 +45,13 @@ java -jar target/ttpc-ges-1.0.jar
 ```
 ---
 ## 📂 Structure du projet
+```
 TTPC-GES/
 ├── src/                # Code source Java
 ├── target/             # Fichiers compilés
 ├── .gitignore
 ├── pom.xml             # Fichier de configuration Maven
 └── README.md           # Page d’accueil
-
+```
 ## 📄 Licence
 Ce projet est sous licence MIT. Voir le fichier LICENSE pour plus d’informations.
