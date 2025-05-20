@@ -42,7 +42,8 @@ git clone https://github.com/LePaulM/TTPC-GES.git
 cd TTPC-GES
 mvn clean package
 java -jar target/ttpc-ges-1.0.jar
-
+'''
+---
 ## 📂 Structure du projet
 TTPC-GES/
 ├── src/                # Code source Java
